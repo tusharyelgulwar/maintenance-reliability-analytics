@@ -1,0 +1,40 @@
+{
+  "simulated_data": true,
+  "as_of_date": "2025-12-31",
+  "currency": "USD",
+  "assumed_cost_per_downtime_hour": 2500,
+  "criticality_multiplier": {
+    "A": 3.0,
+    "B": 2.0,
+    "C": 1.0
+  },
+  "available_budget": 120000,
+  "sensitivity_factors": {
+    "low": 0.7,
+    "high": 1.3
+  },
+  "actions": [
+    {
+      "id": "critical_inspection",
+      "name": "Critical asset inspection pilot",
+      "investment_cost": 45000,
+      "assumed_exposure_reduction_pct": 0.12,
+      "assumed_realization_factor": 0.75
+    },
+    {
+      "id": "condition_monitoring",
+      "name": "Condition monitoring pilot",
+      "investment_cost": 95000,
+      "assumed_exposure_reduction_pct": 0.30,
+      "assumed_realization_factor": 0.55
+    },
+    {
+      "id": "backlog_sprint",
+      "name": "Priority work-order backlog sprint",
+      "investment_cost": 60000,
+      "assumed_exposure_reduction_pct": 0.20,
+      "assumed_realization_factor": 0.65
+    }
+  ]
+}
+

@@ -1,0 +1,18 @@
+{
+  "report_month": "2025-06",
+  "simulated_data": true,
+  "work_orders_completed": 21,
+  "backlog_snapshot_date": null,
+  "open_work_orders": null,
+  "overdue_open_work_orders": null,
+  "pm_due": 16,
+  "pm_completed_on_time": 9,
+  "pm_compliance_pct": 56.3,
+  "total_downtime_hours": 183.6,
+  "unplanned_downtime_hours": 170.8,
+  "unclassified_downtime_events": 0,
+  "maintenance_cost": 41521.53,
+  "backlog_by_department": null,
+  "backlog_aging": null
+}
+

@@ -1,0 +1,29 @@
+{
+  "report_month": "2025-12",
+  "simulated_data": true,
+  "work_orders_completed": 22,
+  "backlog_snapshot_date": "2025-12-31",
+  "open_work_orders": 288,
+  "overdue_open_work_orders": 276,
+  "pm_due": 21,
+  "pm_completed_on_time": 11,
+  "pm_compliance_pct": 52.4,
+  "total_downtime_hours": 181.7,
+  "unplanned_downtime_hours": 161.2,
+  "unclassified_downtime_events": 0,
+  "maintenance_cost": 49655.24,
+  "backlog_by_department": {
+    "Facilities": 66,
+    "Fill & Finish": 18,
+    "Packaging": 51,
+    "Utilities": 54,
+    "Warehouse": 99
+  },
+  "backlog_aging": {
+    "90+": 213,
+    "31-60": 29,
+    "0-30": 25,
+    "61-90": 21
+  }
+}
+

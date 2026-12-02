@@ -1,0 +1,70 @@
+{
+  "simulated_data": true,
+  "interpretation": "Illustrative decision proxy only. Not realized savings, a forecast, a business case, or an approved financial measure.",
+  "as_of_date": "2025-12-31",
+  "currency": "USD",
+  "qualifying_unplanned_events": 153,
+  "unclassified_events_excluded": 0,
+  "planned_events_excluded": 27,
+  "assumed_cost_per_downtime_hour": 2500,
+  "criticality_multiplier": {
+    "A": 3,
+    "B": 2,
+    "C": 1
+  },
+  "available_budget": 120000,
+  "unplanned_hours_by_criticality": {
+    "A": 601.9,
+    "B": 473.8,
+    "C": 355.2
+  },
+  "weighted_exposure_proxy_by_criticality": {
+    "A": 4514250,
+    "B": 2369000,
+    "C": 888000
+  },
+  "baseline_weighted_exposure_proxy": 7771250,
+  "sensitivity_factors": {
+    "low": 0.7,
+    "high": 1.3
+  },
+  "scenarios": [
+    {
+      "id": "condition_monitoring",
+      "name": "Condition monitoring pilot",
+      "investment_cost": 95000,
+      "within_budget": true,
+      "assumed_exposure_reduction_pct": 0.3,
+      "assumed_realization_factor": 0.55,
+      "low_modeled_avoidance": 897579.38,
+      "central_modeled_avoidance": 1282256.25,
+      "high_modeled_avoidance": 1666933.13,
+      "central_net_proxy_after_cost": 1187256.25
+    },
+    {
+      "id": "backlog_sprint",
+      "name": "Priority work-order backlog sprint",
+      "investment_cost": 60000,
+      "within_budget": true,
+      "assumed_exposure_reduction_pct": 0.2,
+      "assumed_realization_factor": 0.65,
+      "low_modeled_avoidance": 707183.75,
+      "central_modeled_avoidance": 1010262.5,
+      "high_modeled_avoidance": 1313341.25,
+      "central_net_proxy_after_cost": 950262.5
+    },
+    {
+      "id": "critical_inspection",
+      "name": "Critical asset inspection pilot",
+      "investment_cost": 45000,
+      "within_budget": true,
+      "assumed_exposure_reduction_pct": 0.12,
+      "assumed_realization_factor": 0.75,
+      "low_modeled_avoidance": 489588.75,
+      "central_modeled_avoidance": 699412.5,
+      "high_modeled_avoidance": 909236.25,
+      "central_net_proxy_after_cost": 654412.5
+    }
+  ]
+}
+

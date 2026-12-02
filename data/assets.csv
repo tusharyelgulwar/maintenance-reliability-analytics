@@ -1,0 +1,42 @@
+asset_id,site,department,asset_type,criticality,commissioned_date
+AST001,Worcester,Utilities,Compressor,A,2012-07-01
+AST002,Worcester,Packaging,HVAC,C,2020-03-01
+AST003,Jayuya,Facilities,CIP Skid,B,2012-03-01
+AST004,North Chicago,Warehouse,Compressor,C,2018-07-01
+AST005,Lake County,Fill & Finish,Boiler,A,2016-04-01
+AST006,Worcester,Warehouse,Pump,C,2012-06-01
+AST007,Lake County,Warehouse,Boiler,B,2019-06-01
+AST008,Jayuya,Facilities,CIP Skid,B,2022-03-01
+AST009,Lake County,Facilities,Boiler,B,2021-01-01
+AST010,Jayuya,Facilities,Filler,A,2022-04-01
+AST011,Jayuya,Facilities,Pump,A,2014-08-01
+AST012,Worcester,Warehouse,Compressor,A,2022-02-01
+AST013,Jayuya,Utilities,HVAC,A,2017-01-01
+AST014,North Chicago,Warehouse,Conveyor,B,2015-05-01
+AST015,North Chicago,Utilities,CIP Skid,C,2022-10-01
+AST016,Worcester,Utilities,Boiler,C,2019-05-01
+AST017,Worcester,Warehouse,Pump,B,2023-07-01
+AST018,North Chicago,Packaging,HVAC,C,2015-04-01
+AST019,Jayuya,Packaging,Pump,B,2013-05-01
+AST020,Worcester,Packaging,Boiler,B,2015-11-01
+AST021,Jayuya,Warehouse,Pump,C,2021-03-01
+AST022,North Chicago,Warehouse,Conveyor,B,2012-12-01
+AST023,Lake County,Facilities,Filler,B,2014-03-01
+AST024,Lake County,Utilities,Compressor,A,2012-04-01
+AST025,Worcester,Facilities,Conveyor,B,2019-08-01
+AST026,North Chicago,Packaging,Filler,A,2017-03-01
+AST027,North Chicago,Utilities,HVAC,A,2018-09-01
+AST028,Worcester,Utilities,Compressor,A,2012-08-01
+AST029,Jayuya,Fill & Finish,Compressor,A,2015-03-01
+AST030,North Chicago,Warehouse,Pump,A,2014-06-01
+AST031,Lake County,Warehouse,HVAC,A,2015-12-01
+AST032,North Chicago,Warehouse,Conveyor,B,2022-12-01
+AST033,North Chicago,Fill & Finish,Conveyor,A,2018-12-01
+AST034,Worcester,Utilities,Filler,C,2016-04-01
+AST035,Jayuya,Warehouse,Compressor,B,2012-06-01
+AST036,Lake County,Warehouse,Compressor,C,2013-05-01
+AST037,North Chicago,Packaging,Boiler,B,2016-07-01
+AST038,Lake County,Facilities,Pump,B,2019-10-01
+AST039,North Chicago,Warehouse,Compressor,A,2017-12-01
+AST040,Jayuya,Packaging,Compressor,C,2017-08-01
+

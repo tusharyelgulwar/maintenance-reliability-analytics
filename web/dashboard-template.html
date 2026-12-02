@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Maintenance and Reliability — Simulated Data</title>
+    <!-- STYLESHEET -->
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <h1>Maintenance and Reliability</h1>
+        <p>Work execution, preventive maintenance, and downtime overview</p>
+      </div>
+      <div class="badge">SIMULATED DATA · PERSONAL PROJECT</div>
+    </header>
+
+    <main class="wrap">
+      <section class="filters" aria-label="Dashboard filters">
+        <label>Site<select id="site"></select></label>
+        <label>Department<select id="department"></select></label>
+        <label>Period<select id="month"></select></label>
+        <span class="period">Snapshot metrics use Dec 31, 2025</span>
+      </section>
+
+      <section class="cards" id="cards" aria-label="Key performance indicators"></section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>PM compliance by month</h2>
+          <p class="hint">On-time completed PMs ÷ PMs due in selected month</p>
+          <div class="bars" id="pmBars"></div>
+        </article>
+        <article class="panel">
+          <h2>Open backlog aging</h2>
+          <p class="hint">Open work orders as of Dec 31, 2025</p>
+          <div class="bars" id="agingBars"></div>
+        </article>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>Open work orders by department</h2>
+          <p class="hint">Snapshot count; filter by site and department</p>
+          <div class="bars" id="deptBars"></div>
+        </article>
+        <article class="panel">
+          <h2>Unplanned downtime by asset</h2>
+          <p class="hint">Selected month · known unplanned events only</p>
+          <div class="bars" id="downBars"></div>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>Overdue work orders</h2>
+        <p class="hint">Highest priority first · snapshot as of Dec 31, 2025</p>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th>WO</th><th>Asset</th><th>Department</th><th>Priority</th>
+                <th>Age</th><th>Due date</th><th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="overdueRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <p class="foot">
+        Synthetic Maximo-style example only. Records are not from a real organization
+        or operating system. Definitions and Power BI notes are in the docs folder.
+      </p>
+    </main>
+
+    <script>
+      /* DASHBOARD_DATA */
+      /* DASHBOARD_APP */
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,16 @@
+{
+  "name": "maintenance-reliability-project",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dashboard": "node scripts/dashboard.mjs",
+    "mbr": "node scripts/mbr.mjs",
+    "scenario": "node scripts/scenario.mjs",
+    "sql:quality": "node scripts/run-sql.mjs quality",
+    "migration": "node scripts/setup.mjs && node scripts/run-sql.mjs quality && node scripts/run-sql.mjs reconcile",
+    "verify": "node scripts/setup.mjs && node scripts/dashboard.mjs && node scripts/mbr.mjs --month 2025-12 && node scripts/scenario.mjs && node scripts/run-sql.mjs quality && node scripts/run-sql.mjs reconcile && node scripts/verify.mjs"
+  }
+}
+
